@@ -1,6 +1,6 @@
 # Geofeed Community Aggregation by MoeDove LLC
-# Generated at: 2026-11-28T09:43:14.135198+00:00
-# Total prefixes: 1559
+# Generated at: 2026-11-29T09:46:17.804751+00:00
+# Total prefixes: 1561
 
 # AS135671 - RBB InfoTech - Last change: Wed, 26 Aug 2026 09:08:39 GMT
 44.31.28.0/24,US,US-MO,Kansas City,
@@ -681,11 +681,13 @@
 2a12:cb41:13f0::/44,,,,
 44.32.191.128/28,CN,CN-JL,Antu,
 
-# AS199794 - EMOCLOUD LTD - Last change: Tue, 08 Sep 2026 06:50:56 GMT
+# AS199794 - EMOCLOUD LTD - Last change: Sun, 29 Nov 2026 09:45:55 GMT
 194.62.119.0/24,JP,JP-13,Tokyo,
 91.200.222.0/24,HK,,Tsuen Wan,
+79.182.242.0/24,US,US-UT,Salt Lake City,
 2a0f:1cc6:ff00::/40,JP,JP-13,Tokyo,
-2a0f:1cc6:fe00::/40,HK,,Tsuen Wan,
+2a0f:1cc6:fe00::/40,US,US-UT,Salt Lake City,
+2a0f:1cc6:fd00::/40,HK,,Tsuen Wan,
 2a0f:1cc6:b160::/44,DE,DE-HE,Frankfurt am Main,
 
 # AS200078 - Potat0 Network - Last change: Sun, 01 Feb 2026 06:16:27 GMT
