@@ -1,6 +1,6 @@
 # Geofeed Community Aggregation by MoeDove LLC
-# Generated at: 2026-11-29T09:46:17.804751+00:00
-# Total prefixes: 1561
+# Generated at: 2026-11-30T10:57:08.273502+00:00
+# Total prefixes: 1562
 
 # AS135671 - RBB InfoTech - Last change: Wed, 26 Aug 2026 09:08:39 GMT
 44.31.28.0/24,US,US-MO,Kansas City,
@@ -1095,11 +1095,12 @@
 2a0f:1cc5:4701::/48,CN,,,
 2a0f:1cc5:4777::/48,TW,TW-TPE,Taipei,
 
-# AS219378 - Sakarin Network - Last change: Sat, 07 Nov 2026 07:45:29 GMT
+# AS219378 - Sakarin Network - Last change: Mon, 30 Nov 2026 07:05:23 GMT
 2602:f92a:1310::/48,JP,JP-13,Tokyo,
 2a0e:4005:ff10::/48,SG,SG-02,Kampong Loyang,
 2a0e:4005:ff20::/48,SG,SG-01,Singapore,
 2a0e:4005:ffd0::/48,TW,TW-TPE,Taipei,
+2a0e:4005:ffd1::/48,JP,JP-13,Tokyo,
 2a0e:4005:ffdd::/48,HK,,Hong Kong,
 2a0f:1cc5:4500::/45,CN,CN-SH,Shanghai,
 2a0f:1cc5:4508::/46,HK,,Hong Kong,
