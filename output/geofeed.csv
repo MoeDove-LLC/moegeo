@@ -1,6 +1,6 @@
 # Geofeed Community Aggregation by MoeDove LLC
-# Generated at: 2026-11-30T10:57:08.273502+00:00
-# Total prefixes: 1562
+# Generated at: 2026-12-01T18:29:47.726601+00:00
+# Total prefixes: 1584
 
 # AS135671 - RBB InfoTech - Last change: Wed, 26 Aug 2026 09:08:39 GMT
 44.31.28.0/24,US,US-MO,Kansas City,
@@ -700,6 +700,26 @@
 2a13:b487:1109::/48,TW,TW-TPE,Taipei,
 2a13:b487:1110::/48,AU,AU-NSW,Sydney,
 
+# AS200936 - Chengjie Guo's Experimental Network - Last change: Tue, 01 Dec 2026 18:29:26 GMT
+2a0a:6040:d600::/44,JP,JP-13,Tokyo,140-0001
+2a0a:6040:d610::/48,US,US-MO,Kansas City,64121
+2a0a:6040:d611::/48,GB,GB-ENG,Coventry,CV1
+2a0a:6040:d613::/48,CA,CA-BC,Vancouver,V5M
+2a0a:6040:d614::/48,DE,DE-HE,Frankfurt am Main,60326
+2a0a:6040:d615::/48,HK,,Hong Kong,
+2a0a:6040:d616::/48,LU,,Luxembourg,
+2a0a:6040:d618::/48,AU,AU-VIC,Melbourne,3207
+2a0a:6040:d619::/48,NL,NL-NH,Amsterdam,1012
+2a0a:6040:d623::/48,CH,,,
+2a0a:6040:d624::/48,AU,AU-NSW,Sydney,2017
+2a0a:6040:d626::/48,CN,CN-SC,Chengdu,610000
+2a0a:6040:d629::/48,SE,SE-AB,Stockholm,100 04
+2a0a:6040:d630::/48,TW,TW-TPE,Taipei,
+2a0f:1cc5:1901::/48,JP,JP-13,Tokyo,140-0001
+2a0f:1cc5:1902::/48,TW,TW-TPE,Taipei,
+2a0f:1cc5:1903::/48,HK,,Hong Kong,
+2a0f:1cc5:1904::/48,TW,TW-TPE,Taipei,
+
 # AS201705 - XiaoLiNetwork - Last change: Sun, 08 Nov 2026 19:38:03 GMT
 2a14:67c3:1689::/48,TW,,,
 2a14:67c3:168a::/48,US,,,
@@ -766,7 +786,7 @@
 2a0a:6040:300::/40,DE,DE-HE,Frankfurt am Main,
 2a0a:6040:e300::/40,AU,AU-NSW,Sydney,
 
-# AS203923 - Hoyoverse Network - Last change: Wed, 25 Nov 2026 07:59:15 GMT
+# AS203923 - Hoyoverse Network - Last change: Mon, 30 Nov 2026 11:05:52 GMT
 2a0f:1cc5:401::/48,HK,,Tsuen Wan,999077
 2a0f:1cc5:402::/48,MO,,Macao,999078
 2a0f:1cc5:403::/48,JP,JP-13,Tokyo,100-0001
@@ -780,6 +800,7 @@
 2406:840:9661::/48,SG,,Singapore,018989
 2a0f:1cc5:40a::/48,HK,,Tsuen Wan,999077
 2a0f:1cc5:40b::/48,DE,DE-HE,Frankfurt,60311
+2a0f:1cc5:40d::/48,JP,JP-13,Tokyo,100-0001
 150.129.43.0/24,HK,,Tsuen Wan,999077
 141.11.193.0/24,HK,,Tsuen Wan,999077
 79.182.191.0/24,HK,,Tsuen Wan,999077
@@ -902,7 +923,7 @@
 # AS213625 - G-HO.ST - Last change: Mon, 01 Jun 2026 06:51:23 GMT
 44.30.15.0/24,US,US-WA,Seattle,
 
-# AS213876 - LangYa Network - Last change: Fri, 23 Oct 2026 06:52:31 GMT
+# AS213876 - LangYa Network - Last change: Tue, 01 Dec 2026 18:29:37 GMT
 2a0f:1cc5:2000::/44,DE,DE-BY,Nuremberg,
 2a0f:1cc5:2020::/44,HK,,Hong Kong,
 2a0f:1cc5:2030::/44,GB,GB-LND,London,
@@ -911,6 +932,9 @@
 2a0f:1cc5:2070::/44,DE,DE-BY,Nuremberg,
 2602:f92a:a462::/48,HK,,Hong Kong,
 2a0f:1cc5:2010::/44,HK,,Hong Kong,
+2a0f:1cc5:2080::/44,CA,,,
+2a0f:1cc5:2090::/44,US,US-CA,San Jose,
+199.19.23.0/24,US,US-CA,San Jose,
 
 # AS214731 - ETO Networks Limited - Last change: Sat, 21 Nov 2026 09:06:32 GMT
 2a0d:2686:1000::/40,JP,JP-12,Tokyo,
