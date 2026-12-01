@@ -1,0 +1,5 @@
+name: "Chengjie Guo's Experimental Network"
+asn: "AS200936"
+contact: "noc@as200936.net"
+geofeed_urls:
+  - "https://as200936.net/geofeed.csv"
