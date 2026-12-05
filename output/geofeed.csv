@@ -1,6 +1,6 @@
 # Geofeed Community Aggregation by MoeDove LLC
-# Generated at: 2026-12-04T02:47:44.868207+00:00
-# Total prefixes: 1591
+# Generated at: 2026-12-05T10:05:13.641415+00:00
+# Total prefixes: 1610
 
 # AS135671 - RBB InfoTech - Last change: Wed, 26 Aug 2026 09:08:39 GMT
 44.31.28.0/24,US,US-MO,Kansas City,
@@ -786,6 +786,26 @@
 2a0a:6040:300::/40,DE,DE-HE,Frankfurt am Main,
 2a0a:6040:e300::/40,AU,AU-NSW,Sydney,
 
+# AS203923 - Suzukumo Network - Last change: Fri, 04 Dec 2026 13:02:20 GMT
+2a0f:1cc5:401::/48,HK,,Tsuen Wan,999077
+2a0f:1cc5:402::/48,MO,,Macao,999078
+2a0f:1cc5:403::/48,JP,JP-13,Tokyo,100-0001
+2a0f:1cc5:404::/48,TW,,Tainan,708
+2a0f:1cc5:405::/48,GB,GB-ENG,London,999020
+2a0f:1cc5:406::/48,MY,,Kuala Lumpur,50000
+2a0f:1cc5:407::/48,HK,,Tsuen Wan,999077
+2a0f:1cc5:408::/48,GB,GB-ENG,London,999020
+2a0f:1cc5:409::/48,JP,JP-13,Tokyo,100-0001
+2406:840:9666::/48,MO,,Macao,999078
+2406:840:9661::/48,SG,,Singapore,018989
+2a0f:1cc5:40a::/48,HK,,Tsuen Wan,999077
+2a0f:1cc5:40b::/48,DE,DE-HE,Frankfurt,60311
+2a0f:1cc5:40c::/48,CA,CA-ON,Toronto,M5H2N2
+2a0f:1cc5:40d::/48,JP,JP-13,Tokyo,100-0001
+150.129.43.0/24,HK,,Tsuen Wan,999077
+141.11.193.0/24,HK,,Tsuen Wan,999077
+79.182.191.0/24,HK,,Tsuen Wan,999077
+
 # AS204142 - Qiankai Lin - Last change: Tue, 24 Nov 2026 11:56:08 GMT
 2a0f:1cc5:3500::/48,US,US-WA,Seattle,98101
 2a0f:1cc5:3501::/48,US,US-WA,Seattle,98101
@@ -853,10 +873,13 @@
 2a01:e281:a400::/48,CN,CN-HB,Wuhan,
 2a01:e281:a410::/44,JP,JP-13,Tokyo,
 
-# AS210352 - ZeroWolf Network - Last change: Fri, 30 Oct 2026 22:11:08 GMT
+# AS210352 - ZeroWolf Network - Last change: Fri, 04 Dec 2026 14:17:40 GMT
+199.19.20.0/24,TW,TW-TPE,Taipei,
+2406:840:9178::/48,TW,TW-TPE,Taipei,
+2602:f92a:a47d::/48,TW,TW-TPE,Taipei,
 2a0f:1cc5:f00::/48,TW,TW-TPE,Taipei,
 2a0f:1cc5:f01::/48,HK,,Hong Kong,
-2a0f:1cc5:f02::/48,JP,JP-13,Tokyo,
+2a0f:1cc5:f02::/48,GB,GB-ENG,Kent,
 2a0f:1cc5:f03::/48,DE,DE-HE,Frankfurt,
 2a0f:1cc5:f04::/48,DE,DE-HE,Frankfurt,
 2a0f:1cc5:f05::/48,HK,,Hong Kong,
@@ -869,9 +892,7 @@
 2a0f:1cc5:f12::/48,HK,,Hong Kong,
 2a0f:1cc5:f13::/48,SG,,Singapore,
 2a0f:1cc5:f14::/48,DE,DE-HE,Frankfurt,
-2602:f92a:a47d::/48,TW,TW-TPE,Taipei,
-2406:840:9178::/48,TW,TW-TPE,Taipei,
-199.19.20.0/24,TW,TW-TPE,Taipei,
+2a0f:1cc5:fff::/48,,,,
 
 # AS211585 - Maiyun Network - Last change: Thu, 15 Oct 2026 06:53:14 GMT
 44.30.70.0/24,,,,
@@ -1126,13 +1147,13 @@
 2a0f:1cc5:4701::/48,CN,,,
 2a0f:1cc5:4777::/48,TW,TW-TPE,Taipei,
 
-# AS219378 - Sakarin Network - Last change: Mon, 30 Nov 2026 07:05:23 GMT
+# AS219378 - Sakarin Network - Last change: Fri, 04 Dec 2026 18:41:10 GMT
 2602:f92a:1310::/48,JP,JP-13,Tokyo,
 2a0e:4005:ff10::/48,SG,SG-02,Kampong Loyang,
 2a0e:4005:ff20::/48,SG,SG-01,Singapore,
 2a0e:4005:ffd0::/48,TW,TW-TPE,Taipei,
 2a0e:4005:ffd1::/48,JP,JP-13,Tokyo,
-2a0e:4005:ffdd::/48,HK,,Hong Kong,
+2a0e:4005:ffdc::/46,HK,,Hong Kong,
 2a0f:1cc5:4500::/45,CN,CN-SH,Shanghai,
 2a0f:1cc5:4508::/46,HK,,Hong Kong,
 2a0f:1cc5:450c::/47,FR,FR-59,Gravelines,
