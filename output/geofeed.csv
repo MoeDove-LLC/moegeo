@@ -1,6 +1,6 @@
 # Geofeed Community Aggregation by MoeDove LLC
-# Generated at: 2026-12-06T09:48:11.650309+00:00
-# Total prefixes: 1609
+# Generated at: 2026-12-07T10:54:13.056465+00:00
+# Total prefixes: 1610
 
 # AS135671 - RBB InfoTech - Last change: Wed, 26 Aug 2026 09:08:39 GMT
 44.31.28.0/24,US,US-MO,Kansas City,
@@ -1098,7 +1098,8 @@
 2a0f:1cc5:6008::/48,DE,DE-HE,Frankfurt am Main,
 2a0f:1cc5:6009::/48,DE,DE-HE,Frankfurt am Main,
 
-# AS218796 - GREYWIND Network - Last change: Sun, 06 Dec 2026 08:11:58 GMT
+# AS218796 - GREYWIND Network - Last change: Sun, 06 Dec 2026 11:55:46 GMT
+2a0f:1cc5:57e0::/44,TW,TW-TPE,Taipei,
 2a0f:1cc5:57fa::/48,DE,,,
 2a0f:1cc5:57fb::/48,TW,TW-TPE,Taipei,
 2a0f:1cc5:57fc::/48,JP,JP-13,Tokyo,
