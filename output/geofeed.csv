@@ -1,6 +1,6 @@
 # Geofeed Community Aggregation by MoeDove LLC
-# Generated at: 2026-12-14T16:46:30.413044+00:00
-# Total prefixes: 1595
+# Generated at: 2026-12-15T21:06:57.091043+00:00
+# Total prefixes: 1592
 
 # AS135671 - RBB InfoTech - Last change: Wed, 26 Aug 2026 09:08:39 GMT
 44.31.28.0/24,US,US-MO,Kansas City,
@@ -20,7 +20,7 @@
 2a14:67c3:caf0::/44,US,US-MO,Kansas City,
 2a14:67c3:cafe::/48,SG,,Singapore,
 
-# AS140227 - HONG KONG COMMUNICATIONS INTERNATIONAL CO., LIMITED - Last change: Sat, 03 Oct 2026 04:57:09 GMT
+# AS140227 - HONG KONG COMMUNICATIONS INTERNATIONAL CO., LIMITED - Last change: Tue, 15 Dec 2026 08:02:06 GMT
 187.126.64.0/20,US,US-CA,Los Angeles,
 201.15.160.0/20,US,US-CA,Los Angeles,
 200.97.32.0/20,US,US-CA,Los Angeles,
@@ -378,14 +378,6 @@
 38.47.225.0/24,SG,,Singapore,
 38.47.226.0/24,SG,,Singapore,
 38.47.227.0/24,SG,,Singapore,
-38.181.48.0/24,SG,,Singapore,
-38.181.49.0/24,SG,,Singapore,
-38.181.50.0/24,SG,,Singapore,
-38.181.51.0/24,SG,,Singapore,
-38.181.52.0/24,SG,,Singapore,
-38.181.53.0/24,SG,,Singapore,
-38.181.54.0/24,SG,,Singapore,
-38.181.55.0/24,SG,,Singapore,
 103.148.218.0/24,HK,,Hong Kong,
 103.148.219.0/24,HK,,Hong Kong,
 104.143.32.0/20,HK,,Hong Kong,
@@ -559,14 +551,6 @@
 45.194.20.0/24,HK,,Hong Kong,
 45.194.21.0/24,HK,,Hong Kong,
 45.194.23.0/24,HK,,Hong Kong,
-45.207.10.0/24,HK,,Hong Kong,
-45.207.11.0/24,HK,,Hong Kong,
-45.207.12.0/24,HK,,Hong Kong,
-45.207.13.0/24,HK,,Hong Kong,
-45.207.14.0/24,HK,,Hong Kong,
-45.207.15.0/24,HK,,Hong Kong,
-45.207.8.0/24,HK,,Hong Kong,
-45.207.9.0/24,HK,,Hong Kong,
 103.110.220.0/24,JP,JP-13,Tokyo,
 103.110.221.0/24,JP,JP-13,Tokyo,
 103.127.240.0/24,JP,JP-13,Tokyo,
@@ -624,22 +608,6 @@
 154.39.80.0/24,US,US-CA,Los Angeles,
 154.39.81.0/24,US,US-CA,Los Angeles,
 154.39.82.0/24,US,US-CA,Los Angeles,
-38.181.40.0/24,US,US-CA,Los Angeles,
-38.181.41.0/24,US,US-CA,Los Angeles,
-38.181.42.0/24,US,US-CA,Los Angeles,
-38.181.43.0/24,US,US-CA,Los Angeles,
-38.181.44.0/24,US,US-CA,Los Angeles,
-38.181.45.0/24,US,US-CA,Los Angeles,
-38.181.46.0/24,US,US-CA,Los Angeles,
-38.181.47.0/24,US,US-CA,Los Angeles,
-38.181.56.0/24,US,US-CA,Los Angeles,
-38.181.57.0/24,US,US-CA,Los Angeles,
-38.181.58.0/24,US,US-CA,Los Angeles,
-38.181.59.0/24,US,US-CA,Los Angeles,
-38.181.60.0/24,US,US-CA,Los Angeles,
-38.181.61.0/24,US,US-CA,Los Angeles,
-38.181.62.0/24,US,US-CA,Los Angeles,
-38.181.63.0/24,US,US-CA,Los Angeles,
 38.47.236.0/24,US,US-CA,Los Angeles,
 38.47.237.0/24,US,US-CA,Los Angeles,
 38.47.238.0/24,US,US-CA,Los Angeles,
@@ -719,7 +687,7 @@
 2a13:b487:1109::/48,TW,TW-TPE,Taipei,
 2a13:b487:1110::/48,AU,AU-NSW,Sydney,
 
-# AS200936 - Chengjie Guo's Experimental Network - Last change: Mon, 14 Dec 2026 16:45:57 GMT
+# AS200936 - Chengjie Guo's Experimental Network - Last change: Tue, 15 Dec 2026 21:06:24 GMT
 2a0a:6040:d600::/44,JP,JP-13,Tokyo,140-0001
 2a0a:6040:d610::/48,US,US-MO,Kansas City,64121
 2a0a:6040:d611::/48,GB,GB-ENG,Coventry,CV1
@@ -735,8 +703,9 @@
 2a0a:6040:d629::/48,SE,SE-AB,Stockholm,100 04
 2a0a:6040:d630::/48,TW,TW-TPE,Taipei,
 2a0a:6040:d633::/48,NZ,NZ-AUK,Auckland,
-2a0a:6040:d634::/48,NL,NL-NH,Amsterdam,
+2a0a:6040:d634::/48,NL,NL-LI,Eygelshoven,6471
 2a0a:6040:d635::/48,US,US-NY,New York,
+2a0a:6040:d636::/48,FR,FR-PAC,Marseille,
 2a0f:1cc5:1901::/48,JP,JP-13,Tokyo,140-0001
 2a0f:1cc5:1902::/48,TW,TW-TPE,Taipei,
 2a0f:1cc5:1903::/48,HK,,Hong Kong,
@@ -746,6 +715,20 @@
 2a0f:1cc5:1907::/48,GB,GB-ENG,Hounslow,
 2a0f:1cc5:1908::/48,DE,DE-HE,Kassel,
 2a0f:1cc5:1909::/48,US,US-CA,Fremont,
+2a0f:1cc5:1911::/48,DE,DE-HE,Frankfurt am Main,
+
+# AS201705 - XiaoLiNetwork - Last change: Sun, 08 Nov 2026 19:38:03 GMT
+2a14:67c3:1689::/48,TW,,,
+2a14:67c3:168a::/48,US,,,
+2a14:7dc0:510::/48,JP,,,
+2a14:7dc0:511::/48,SG,,,
+2a14:7dc0:512::/48,CN,,,
+2a14:7dc0:515::/48,HK,,,
+2a14:7dc0:516::/48,CA,,,
+2a14:7dc0:517::/48,NL,,,
+2a14:7dc0:51b::/48,JP,,,
+2a14:7dc0:51c::/48,GB,,,
+2a14:7dc0:51d::/48,DE,,,
 
 # AS202335 - Haima Global Network - Last change: Sat, 12 Dec 2026 20:23:18 GMT
 2a0f:1cc5:2600::/44,DE,DE-HE,Frankfurt,
@@ -796,11 +779,27 @@
 44.30.151.0/26,TW,TW-TPE,Taipei,
 44.30.151.128/29,TW,TW-KHH,Kaohsiung,
 
-# AS203888 - USKVM LLC - Last change: Tue, 29 Sep 2026 07:48:25 GMT
+# AS203888 - USKVM LLC - Last change: Tue, 15 Dec 2026 21:06:28 GMT
+2a0a:6040:300::/40,,,,
+2a0a:6040:e300::/40,,,,
+2a0a:6040:e300::/44,,,,
+2a0a:6040:e310::/44,CA,CA-AB,Calgary,
+2a0a:6040:e320::/44,US,US-MO,Kansas City,
+2a0a:6040:e330::/44,US,US-CA,Los Angeles,
+2a0a:6040:e340::/44,GB,GB-ENG,London,
+2a0a:6040:e350::/44,CH,CH-TI,Chiasso,
+2a0a:6040:e360::/44,DE,DE-HE,Frankfurt am Main,
+2a0a:6040:e370::/44,NL,NL-NH,Amsterdam,
+2a0a:6040:e380::/44,HK,,Hong Kong,
+2a0a:6040:e390::/44,TW,TW-TPE,Taipei,
+2a0a:6040:e3a0::/44,NZ,NZ-AUK,Auckland,
+2a0a:6040:e3b0::/44,AU,AU-NSW,Sydney,
+2a0a:6040:e3c0::/44,JP,JP-13,Tokyo,
+2a0a:6040:e3d0::/44,SG,,Singapore,
+2a0a:6040:e3e0::/44,,,,
+2a0a:6040:e3f0::/44,,,,
+2a0c:9a40:84c0::/44,,,,
 44.32.161.0/24,US,US-CA,San Diego,
-2a0c:9a40:84c0::/44,DE,DE-HE,Frankfurt am Main,
-2a0a:6040:300::/40,DE,DE-HE,Frankfurt am Main,
-2a0a:6040:e300::/40,AU,AU-NSW,Sydney,
 
 # AS203923 - Suzukumo Network - Last change: Thu, 10 Dec 2026 18:20:27 GMT
 2a0f:1cc5:401::/48,HK,,Tsuen Wan,999077
