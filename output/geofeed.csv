@@ -1,6 +1,6 @@
 # Geofeed Community Aggregation by MoeDove LLC
-# Generated at: 2026-12-18T07:41:57.831583+00:00
-# Total prefixes: 1593
+# Generated at: 2026-12-19T07:22:35.917616+00:00
+# Total prefixes: 1604
 
 # AS135671 - RBB InfoTech - Last change: Wed, 26 Aug 2026 09:08:39 GMT
 44.31.28.0/24,US,US-MO,Kansas City,
@@ -839,7 +839,7 @@
 2a0f:1cc6:bab8::/48,HK,,Hong Kong,
 89.23.82.0/24,MY,MY-14,Kuala Lumpur,
 
-# AS206069 - Cornseed Limited - Last change: Sat, 28 Nov 2026 07:49:33 GMT
+# AS206069 - Cornseed Limited - Last change: Fri, 18 Dec 2026 14:50:19 GMT
 87.76.198.0/24,JP,JP-13,Tokyo,
 82.22.26.0/24,JP,JP-13,Tokyo,
 82.29.38.0/24,JP,JP-13,Tokyo,
@@ -847,10 +847,11 @@
 87.86.87.0/24,JP,JP-13,Tokyo,
 87.86.22.0/24,JP,JP-13,Tokyo,
 16.5.55.0/24,JP,JP-13,Tokyo,
-87.86.0.0/22,GB,GB-LND,London,
 77.67.18.0/24,JP,JP-13,Tokyo,
 217.217.11.0/24,JP,JP-13,Tokyo,
 79.182.205.0/24,JP,JP-13,Tokyo,
+151.246.200.0/21,JP,JP-13,Tokyo,
+79.183.94.0/23,JP,JP-13,Tokyo,
 104.247.211.0/24,US,US-CA,Los Angeles,
 2a14:7586:6109::/48,JP,JP-13,Tokyo,
 2a14:7586:6111::/48,JP,JP-13,Tokyo,
@@ -875,6 +876,20 @@
 44.30.169.0/24,US,US-CA,San Diego,
 44.30.169.0/25,US,US-CA,San Diego,
 44.30.169.128/25,US,US-CA,San Diego,
+
+# AS209294 - FansNET - Last change: Mon, 18 May 2026 09:38:43 GMT
+44.31.212.1/32,CN,CN-HB,Wuhan,
+44.31.212.2/31,HK,,,
+44.31.212.4/31,JP,JP-13,Tokyo,
+44.31.212.6/31,JP,JP-13,Tokyo,
+44.31.212.8/31,JP,JP-13,Tokyo,
+44.31.212.10/31,US,US-MO,Kansas City,
+44.31.212.14/31,HK,,,
+44.31.212.16/31,NL,NL-NH,Amsterdam,
+44.31.212.24/29,JP,JP-13,Tokyo,
+44.31.212.128/25,JP,JP-13,Tokyo,
+2a01:e281:a400::/48,CN,CN-HB,Wuhan,
+2a01:e281:a410::/44,JP,JP-13,Tokyo,
 
 # AS210352 - ZeroWolf Network - Last change: Fri, 04 Dec 2026 14:17:40 GMT
 199.19.20.0/24,TW,TW-TPE,Taipei,
@@ -1455,10 +1470,6 @@
 2602:814:ffd8::/46,ZA,,,
 2602:814:ffdc::/46,ZM,,,
 2602:814:ffe0::/46,ZW,,,
-
-# AS35145 - Nyatwork - Last change: Wed, 14 Oct 2026 13:21:46 GMT
-5.181.226.0/24,TW,,Taipei,
-2a0e:800::/48,TW,,Taipei,
 
 # AS402333 - Tianshome Network Services - Last change: Mon, 23 Nov 2026 10:11:50 GMT
 2001:678:1184:8500::/56,HK,,Hong Kong (Chek Lap Kok),
